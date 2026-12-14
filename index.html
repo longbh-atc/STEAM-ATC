@@ -1,9 +1,9 @@
 <!doctype html>
 <html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Thế giới khi con lớn lên sẽ khác hôm nay – Giáo dục AI, STEM từ Hàn Quốc | ATC VINA</title>
-<meta name="description" content="Thế giới khi con lớn lên sẽ khác hôm nay, năng lực con cần cũng khác. ATC mang giáo dục AI và STEM của Hàn Quốc đến trường mầm non và trung tâm tiếng Anh tại Hà Nội. Chương trình tiêu biểu Play Code Speak cho trẻ 5–6 tuổi. Đăng ký demo giáo cụ miễn phí cho Ban Giám hiệu và giáo viên.">
-<meta property="og:title" content="Thế giới khi con lớn lên sẽ khác hôm nay. Năng lực con cần cũng khác.">
-<meta property="og:description" content="Giáo dục AI và STEM từ Hàn Quốc cho trẻ 5–6 tuổi tại Hà Nội. Demo miễn phí cho Ban Giám hiệu và giáo viên, trực tiếp hoặc online.">
+<title>Tư duy Logic và tiếng Anh – Hành trang cho con bước vào thời đại AI | Play Code Speak · ATC VINA</title>
+<meta name="description" content="Tư duy Logic và tiếng Anh – hành trang cho con bước vào thời đại AI. Play Code Speak: học sinh sử dụng khối lệnh CleverBlocks để đưa robot RoBico về đích, học lập trình bằng tiếng Anh. Chương trình giáo dục AI và STEM đến từ Hàn Quốc, dành cho lứa tuổi Mầm non hoặc tiền tiểu học.">
+<meta property="og:title" content="Tư duy Logic và tiếng Anh – Hành trang cho con bước vào thời đại AI.">
+<meta property="og:description" content="Chương trình giáo dục AI và STEM đến từ Hàn Quốc, dành cho lứa tuổi Mầm non hoặc tiền tiểu học. Demo miễn phí cho Ban Giám hiệu và giáo viên, trực tiếp hoặc trực tuyến.">
 <meta property="og:image" content="img/og-image.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;700;800&display=swap" rel="stylesheet">
 <style>
@@ -134,7 +134,6 @@ label{display:block;font-size:15px;font-weight:600;color:var(--navy);margin-bott
 input{width:100%;margin-top:6px;padding:13px 14px;border:1.5px solid var(--line);border-radius:12px;font:inherit;font-size:16px}
 .chk{display:flex;gap:10px;font-weight:400;font-size:14px;color:var(--ink);align-items:flex-start}.chk input{width:auto;margin-top:4px}
 .chk a{color:var(--coral-d)}
-#fmsg{display:none;margin-top:14px;font-size:15px;font-weight:600;color:var(--teal)}
 .contact-list{margin-top:24px;display:grid;gap:12px}.contact-list div{background:#fff;border-radius:16px;padding:14px 18px;font-size:16px}.contact-list b{display:block;color:var(--navy)}
 details{border-bottom:1px solid var(--line);padding:18px 0}
 summary{cursor:pointer;font-weight:700;color:var(--navy);font-size:18px;list-style:none;display:flex;justify-content:space-between;gap:12px}
@@ -207,7 +206,7 @@ footer a{color:#fff}
 /* v3.1 images */
 .cap.ai{background:rgba(255,255,255,.95);border:1px solid rgba(30,47,77,.14);font-size:12px;padding:3px 11px;left:auto;right:12px;bottom:12px}
 .hero .pic{aspect-ratio:4/3.2;background:#F9E9DF}
-.hero .pic img{object-position:82% 50%}
+.hero .pic img{object-position:50% 50%}
 figure.banner{position:relative;margin:22px 0 6px;border-radius:24px;overflow:hidden;aspect-ratio:21/8;background:#F2DDCC}
 figure.banner img{width:100%;height:100%;object-fit:cover;object-position:60% 32%;display:block}
 figure.banner.cls{aspect-ratio:21/8}figure.banner.cls img{object-position:50% 55%}
@@ -225,7 +224,7 @@ figure.banner.tch{aspect-ratio:21/7;margin:10px 0 16px}figure.banner.tch img{obj
 @media(max-width:760px){
  figure.banner{aspect-ratio:4/3;border-radius:18px}figure.banner img{object-position:62% 40%}
  figure.banner.tch{aspect-ratio:3/2}
- .hero .pic{aspect-ratio:4/3}.hero .pic img{object-position:84% 50%}
+ .hero .pic{aspect-ratio:4/3}.hero .pic img{object-position:50% 50%}
  .mech3{grid-template-columns:1fr 1fr 1fr;gap:8px}.mech3>i{display:none}
  .mech3 figcaption{font-size:12px;padding:7px 7px;line-height:1.3}.mech3 figcaption b{width:20px;height:20px;font-size:11px;margin-right:4px}
 }
@@ -394,19 +393,43 @@ form select{width:100%;margin-top:6px;padding:13px 14px;border:1.5px solid var(-
  .assure.cklist{gap:8px!important;margin-top:12px!important}
  .st274 b{font-size:22px!important}
 }
+
+/* v4.0 hero proposal (대표 12/11 20:52 "히어로 이미지가 있는 것을 선호")
+   PC: v3.9 첫 화면 그대로(오른쪽에 히어로 일러스트) / 모바일: 맨 위에 같은 히어로 일러스트 배너 */
+@media(max-width:760px){
+ .hero{padding-top:0}
+ .hero .herobg{display:block;position:relative;height:230px;margin:0 -18px 14px;background:url(img/real-robico-cleverblocks.jpg) 50% 55%/cover no-repeat}
+ .hero .herobg:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(255,250,244,0) 65%,rgba(255,250,244,.95) 100%)}
+ .hero .mpic{display:none!important}
+ .hero .pic{display:none}
+}
+
+.hero{overflow-x:clip}
+.contactcard{background:#fff;border-radius:26px;padding:32px;box-shadow:0 12px 34px rgba(30,47,77,.08);display:grid;gap:14px}
+.contactcard .cbtn{width:100%;box-sizing:border-box;text-align:center}
+.contactcard .cnote{font-size:14px;color:var(--ink);line-height:1.6;margin:4px 0 0}.contactcard .cnote a{color:var(--coral-d)}
+@media(max-width:760px){.contactcard{padding:22px}}
+
+/* v4.2: menu dài hơn (Trang review) */
+.nav .brand{flex-shrink:0}
+@media(min-width:761px){.nav nav{gap:16px;font-size:14px}}
+@media(min-width:761px) and (max-width:1240px){.nav .brand span{display:none}.nav nav{gap:12px;font-size:13.5px}}
+@media(min-width:761px) and (max-width:980px){.nav nav a[href="#nguon"],.nav nav a[href="#hop-tac"]{display:none}}
+ul.road1 li{margin-bottom:4px}
+.kit ul li{margin-bottom:2px}
+.g1 b{display:inline!important;font-size:inherit!important;margin:0!important}
 </style>
 <script>
 /* ==== ĐIỀN THÔNG TIN Ở ĐÂY (xem fill-in-sheet.md). Để trống = hiện ô cần điền ==== */
 window.SITE = {
   hopquy: "",         // để trống = câu trung lập mặc định. KHÔNG ghi "đã hợp quy" trước khi có giấy chứng nhận.
-  hotline: "",        // ví dụ "0912 345 678"
-  zaloName: "",       // ví dụ "Play Code Speak – ATC VINA"
-  zaloUrl: "",        // ví dụ "https://zalo.me/..."
-  email: "",          // chờ quyết định tên miền
+  hotline: "0965 395 531",        // ví dụ "0912 345 678"
+  zaloName: "0965 395 531",       // ví dụ "Play Code Speak – ATC VINA"
+  zaloUrl: "https://zalo.me/0965395531",        // ví dụ "https://zalo.me/..."
+  email: "edu-vina@ssem.re.kr",          // chờ quyết định tên miền
   address: "",
   contactPerson: "",  // ví dụ "Cô Lan – Phụ trách hợp tác trường mầm non"
-  formEndpoint: "",   // URL nhận dữ liệu form (Google Apps Script / Supabase ...)
-  homepageUrl: "",    // địa chỉ trang web này khi đã chạy (dùng cho mã QR ở tờ gấp: trang Nguồn & văn bản = địa chỉ + #nguon)
+  homepageUrl: "https://www.atcvina.com.vn",    // địa chỉ trang web này khi đã chạy (dùng cho mã QR ở tờ gấp: trang Nguồn & văn bản = địa chỉ + #nguon)
   videoUrl: "",       // URL nhúng video lớp học thật 30–60 giây (YouTube embed hoặc .mp4)
   testimonial: null   // {quote:"...", name:"...", role:"...", school:"..."} – chỉ khi có đồng ý bằng văn bản
 };
@@ -423,25 +446,25 @@ window.SITE = {
 </svg>
 <header><div class="wrap nav">
   <a href="#" class="brand"><img src="img/atc_logo.png" alt="ATC – Hiệp hội Giáo viên Tin học Hàn Quốc"><span>Hiệp hội Giáo viên<br>Tin học Hàn Quốc</span></a>
-  <nav><a href="#the-gioi-moi">Vì sao</a><a href="#han-quoc">Từ Hàn Quốc</a><a href="#play-code-speak">Play Code Speak</a><a href="#giao-vien">Nhà trường</a><a href="#hop-tac">Hợp tác</a><a href="#faq">Câu hỏi</a><a href="#nguon">Nguồn</a></nav>
+  <nav><a href="#the-gioi-moi">Giá trị mang lại</a><a href="#han-quoc">Về ATC</a><a href="#play-code-speak">Chương trình Play Code Speak</a><a href="#giao-vien">Giải pháp</a><a href="#hop-tac">Hợp tác</a><a href="#faq">Câu hỏi</a><a href="#nguon">Nguồn</a></nav>
   <a class="btn" href="#dang-ky">Đăng ký demo</a>
 </div></header>
 
-<section class="hero"><div class="wrap">
+<section class="hero"><div class="herobg" role="img" aria-label="Ảnh thực tế: học sinh tự đặt khối lệnh CleverBlocks, robot RoBico trên bản đồ"></div><div class="wrap">
   <div class="grid">
     <div>
-      <div class="kicker">Giáo dục AI · STEM · Tiếng Anh cho trẻ 5–6 tuổi tại Hà Nội</div>
-      <h1>Thế giới khi con lớn lên sẽ khác hôm nay. <em class="hl2">Năng lực con cần cũng&nbsp;khác.</em></h1>
-      <p class="lead">ATC mang giáo dục AI và STEM tiên tiến của Hàn Quốc, do giáo viên Hàn Quốc xây dựng và áp dụng trong trường học, đến trường mầm non và trung tâm tiếng Anh tại Hà Nội.</p>
-      <p class="lead1">Giáo dục AI · STEM từ Hàn Quốc cho trường mầm non và trung tâm tiếng Anh tại Hà Nội.</p>
+      <div class="kicker">Giáo dục AI · STEM · Tiếng Anh · Dành cho lứa tuổi Mầm non hoặc tiền tiểu học</div>
+      <h1>Tư duy Logic và tiếng Anh. <em class="hl2">Hành trang cho con bước vào thời đại&nbsp;AI.</em></h1>
+      <p class="lead">ATC mang giáo dục AI và STEM tiên tiến của Hàn Quốc, do đội ngũ giáo viên Tin học Hàn Quốc xây dựng và áp dụng trong trường học, đến với trẻ em Việt Nam.</p>
+      <p class="lead1">Giáo dục AI · STEM do đội ngũ giáo viên Tin học Hàn Quốc xây dựng, đến với trẻ em Việt Nam.</p>
       <div class="mpic"><span class="cap">Ảnh thực tế · Lớp học tại Hàn Quốc</span></div>
-      <a class="flag" href="#play-code-speak"><span>Chương trình tiêu biểu</span><b>Play Code Speak</b><i>Muốn robot về đích, bé phải nói tiếng Anh.</i></a>
+      <a class="flag" href="#play-code-speak"><span>Chương trình tiêu biểu</span><b>Play Code Speak</b><i>Bé tự sắp xếp khối lệnh CleverBlocks để robot RoBico về đích, vừa học vừa chơi bằng tiếng Anh.</i></a>
       <div class="fork"><a class="fk sch" href="#dang-ky" data-role="truong"><small>Tôi là</small>Nhà trường / trung tâm<span>Đăng ký demo miễn phí →</span></a><a class="fk par" href="#phu-huynh"><small>Tôi là</small>Phụ huynh<span>Giới thiệu cho trường của con →</span></a></div>
     </div>
-    <div class="pic"><img src="img/ai/hero.jpg" width="1400" height="600" alt="Hình minh họa: cô giáo và các bé ngồi quanh bản đồ ô vuông, bé nói lệnh và đặt thẻ mũi tên để robot đi theo"><span class="cap ai">Hình minh họa</span></div>
+    <div class="pic"><img src="img/real-robico-cleverblocks.jpg" width="1011" height="756" alt="Ảnh thực tế: học sinh tự đặt khối lệnh CleverBlocks trên bản đồ, robot RoBico bên cạnh"><span class="cap">Ảnh thực tế · RoBico và CleverBlocks</span></div>
   </div>
   <p class="did"><b>Đã làm:</b> trại hè 8 buổi + tập huấn 10 giáo viên <span>tại một trường mầm non Hàn Quốc ở Hà Nội</span></p>
-  <div class="recruitline"><span class="recruit">Đang tuyển trường thí điểm đầu tiên tại Hà Nội</span></div>
+  <div class="recruitline"><span class="recruit">Tìm kiếm đối tác / trường / trung tâm hợp tác triển khai chương trình dài hạn</span></div>
 </div></section>
 
 <section class="video" id="videosec" hidden><div class="wrap" id="video">
@@ -449,78 +472,78 @@ window.SITE = {
 
 <section id="the-gioi-moi"><div class="wrap">
   <div class="wtop"><div>  <div class="kicker">Vì sao cần một cách học mới</div>
-  <h2>AI đã có mặt khắp nơi. Con cần nhiều hơn những gì chúng ta từng học.</h2>
-  <p class="lead">Khoảng năm 2040, con bước vào tuổi đi làm, khi máy móc làm được nhiều việc hơn hôm nay. Điều giúp con tự tin không phải là thuộc thật nhiều, mà là biết suy nghĩ, biết hợp tác và biết dùng công nghệ để giải quyết vấn đề.</p>
-  <p class="g1"><b>Từ năm học 2026–2027, học sinh từ lớp 1 có 12 tiết giáo dục AI mỗi năm</b> (<a href="https://xaydungchinhsach.chinhphu.vn/quyet-dinh-so-2422-qd-bgddt-ve-khung-noi-dung-giao-duc-tri-tue-nhan-tao-ai-cho-hoc-sinh-pho-thong-119260820163256297.htm" target="_blank" rel="noopener">Quyết định 2422/QĐ-BGDĐT</a>). Năm sau, các bé 5–6 tuổi hôm nay vào lớp 1.</p>
+  <h2>Thế giới con lớn lên cần khả năng tư duy, hợp tác và vận dụng công nghệ.</h2>
+  <p class="lead">Khoảng năm 2040, khi bước vào độ tuổi lao động, con sẽ sống trong một thế giới mà máy móc và AI có thể đảm nhiệm nhiều công việc hơn hiện nay. Vì vậy, điều quan trọng không phải là con biết sử dụng thật nhiều công nghệ, mà là có khả năng tư duy, hợp tác và vận dụng công nghệ để giải quyết vấn đề một cách hiệu quả.</p>
+  <p class="g1">Đây cũng là định hướng giáo dục trong nhà trường hiện nay. Theo <a href="https://xaydungchinhsach.chinhphu.vn/quyet-dinh-so-2422-qd-bgddt-ve-khung-noi-dung-giao-duc-tri-tue-nhan-tao-ai-cho-hoc-sinh-pho-thong-119260820163256297.htm" target="_blank" rel="noopener">Quyết định 2422/QĐ-BGDĐT</a>, <b>từ năm học 2026–2027, học sinh lớp 1 có 12 tiết giáo dục AI mỗi năm</b>. Như vậy, các bé 5–6 tuổi hôm nay sẽ bước vào lớp 1 trong năm học tiếp theo và cần được chuẩn bị những năng lực nền tảng ngay từ bậc mầm non.</p>
   </div>
   <figure class="banner wimg"><img src="img/ai/world.jpg" loading="lazy" width="1400" height="788" alt="Hình minh họa: một bé gái nhìn ra thành phố tương lai xanh"><span class="cap ai">Hình minh họa</span></figure>
   </div>
   <div class="why3">
-    <div><b>39%</b><h3>Kỹ năng đang thay đổi</h3><p>Các nhà tuyển dụng dự báo 39% kỹ năng cốt lõi của người lao động sẽ thay đổi đến năm 2030. Nhóm kỹ năng tăng nhanh nhất gồm AI và dữ liệu lớn, hiểu biết công nghệ, tư duy sáng tạo.</p><small>Diễn đàn Kinh tế Thế giới, <a href="https://www.weforum.org/publications/the-future-of-jobs-report-2025/" target="_blank" rel="noopener">Future of Jobs Report 2025</a></small></div>
-    <div><b>×2</b><h3>Hàn Quốc tăng gấp đôi giờ Tin học</h3><p>Chương trình sửa đổi 2022, áp dụng dần từ 2025: tiểu học từ 17 lên ít nhất 34 giờ, THCS từ 34 lên ít nhất 68 giờ, gồm lập trình và trí tuệ nhân tạo.</p><small>Bộ Giáo dục Hàn Quốc, <a href="https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=141&amp;boardSeq=93458&amp;lev=0&amp;statusYN=W" target="_blank" rel="noopener">chương trình giáo dục sửa đổi 2022</a></small></div>
+    <div><b>39%</b><h3>Kỹ năng cốt lõi của người lao động sẽ thay đổi đến năm 2030</h3><p>Các nhà tuyển dụng dự báo 39% kỹ năng cốt lõi của người lao động sẽ thay đổi đến năm 2030. Nhóm kỹ năng tăng nhanh nhất gồm AI và dữ liệu lớn, hiểu biết công nghệ, tư duy sáng tạo.</p><small>Diễn đàn Kinh tế Thế giới, <a href="https://www.weforum.org/publications/the-future-of-jobs-report-2025/" target="_blank" rel="noopener">Future of Jobs Report 2025</a></small></div>
+    <div><b>×2</b><h3>Hàn Quốc tăng gấp đôi giờ Tin học để chuẩn bị cho thời đại AI</h3><p>Chương trình sửa đổi 2022, áp dụng dần từ 2025: tiểu học từ 17 lên ít nhất 34 giờ, THCS từ 34 lên ít nhất 68 giờ, gồm lập trình và trí tuệ nhân tạo.</p><small>Bộ Giáo dục Hàn Quốc, <a href="https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=141&amp;boardSeq=93458&amp;lev=0&amp;statusYN=W" target="_blank" rel="noopener">chương trình giáo dục sửa đổi 2022</a></small></div>
   </div>
   <p class="wen2"><b>Tiếng Anh cũng đang trở thành ưu tiên quốc gia.</b> <a href="https://vanban.chinhphu.vn/?docid=215728&amp;pageid=27160" target="_blank" rel="noopener">Quyết định 2371/QĐ-TTg (27/10/2025)</a> đặt mục tiêu đưa tiếng Anh thành ngôn ngữ thứ hai trong trường học; ở mầm non: làm quen với tiếng Anh, hướng tới năng lực giao tiếp.</p>
-  <h3 class="sub3">Sáu năng lực cho thế giới mới, bắt đầu từ tuổi 5–6</h3>
+  <h3 class="sub3">Sáu năng lực cần thiết cho thời đại mới</h3>
   <p class="mini">Phụ huynh Việt Nam cũng kỳ vọng ở con trước hết là kỹ năng giao tiếp, sau đó là giải quyết vấn đề (khảo sát 825 phụ huynh, <a href="https://britchamvn.com/wp-content/uploads/2026/01/BritCham-x-Decision-Lab-Vietnam-education-landscape-2025-Full-report_Nov-25.pdf" target="_blank" rel="noopener">BritCham &amp; Decision Lab, 2025</a>).</p>
   <div class="comp6">
-    <div><img class="ic" src="img/ai/icon-ai.jpg" width="160" height="160" loading="lazy" alt=""><b>Hiểu biết nền tảng về AI</b><p>Máy móc làm theo lệnh do con người tạo ra. Bé ra lệnh, robot làm theo thẻ.</p></div>
+    <div><img class="ic" src="img/ai/icon-ai.jpg" width="160" height="160" loading="lazy" alt=""><b>Hiểu biết nền tảng về AI</b><p>Máy móc làm theo lệnh do con người tạo ra.</p></div>
     <div><img class="ic" src="img/ai/icon-ct.jpg" width="160" height="160" loading="lazy" alt=""><b>Tư duy máy tính</b><p>Chia việc thành từng bước, sắp đúng thứ tự, thử lại khi robot đi sai đường.</p></div>
     <div><img class="ic" src="img/ai/icon-stem.jpg" width="160" height="160" loading="lazy" alt=""><b>STEM</b><p>Đếm bước, phương hướng, đọc bản đồ và lên kế hoạch đường đi.</p></div>
     <div><img class="ic" src="img/ai/icon-creativity.jpg" width="160" height="160" loading="lazy" alt=""><b>Sáng tạo</b><p>Tự tìm một đường khác để đưa robot về đích.</p></div>
-    <div><img class="ic" src="img/ai/icon-collab.jpg" width="160" height="160" loading="lazy" alt=""><b>Hợp tác</b><p>Một bạn nói, một bạn đặt thẻ, cả nhóm chờ lượt và giúp nhau.</p></div>
+    <div><img class="ic" src="img/ai/icon-collab.jpg" width="160" height="160" loading="lazy" alt=""><b>Hợp tác</b><p>Cả nhóm cùng bàn đường đi, từng bé tự đặt khối lệnh khi đến lượt và giúp nhau.</p></div>
     <div><img class="ic" src="img/ai/icon-english.jpg" width="160" height="160" loading="lazy" alt=""><b>Tiếng Anh, công cụ toàn cầu</b><p>Nói tiếng Anh để làm được việc, không chỉ để thuộc bài.</p></div>
   </div>
-  <div class="honest"><b>Ở tuổi 5–6, bé chưa dùng công cụ AI và không học trên màn hình.</b> Bé xây nền móng mà giáo dục AI ở trường phổ thông sẽ cần: hiểu máy làm theo lệnh, suy nghĩ từng bước, hợp tác và tự tin nói. Tổng hợp 13 nghiên cứu về robot giáo dục ở trẻ mầm non cho thấy trẻ tiến bộ rõ rệt về năng lực STEM (<a href="https://files.eric.ed.gov/fulltext/EJ1471814.pdf" target="_blank" rel="noopener">Trapero-González và cs., 2025</a>).</div>
+  <div class="honest"><p style="margin:0 0 8px">Ở độ tuổi 5–6, trẻ chưa cần trực tiếp sử dụng các công cụ AI hay học tập thông qua màn hình. Thay vào đó, đây là giai đoạn quan trọng để hình thành những năng lực nền tảng, giúp trẻ sẵn sàng tiếp cận giáo dục AI ở các cấp học sau, bao gồm: <b>hiểu cách máy móc thực hiện theo lệnh, biết suy nghĩ và giải quyết vấn đề theo từng bước, có khả năng hợp tác và tự tin diễn đạt bằng lời nói.</b></p><p style="margin:0">Theo tổng hợp 13 nghiên cứu về robot giáo dục trong giáo dục mầm non, trẻ có sự tiến bộ rõ rệt về năng lực STEM khi tham gia các hoạt động này (<a href="https://files.eric.ed.gov/fulltext/EJ1471814.pdf" target="_blank" rel="noopener">Trapero-González và cs., 2025</a>).</p></div>
 </div></section>
 
 <section id="han-quoc" style="padding-top:20px"><div class="wrap">
-  <div class="kicker">Từ trường học Hàn Quốc đến Hà Nội</div>
-  <h2>Giáo dục AI và STEM của Hàn Quốc, từ một tổ chức của giáo viên Hàn Quốc.</h2>
-  <p class="lead">Hiệp hội Giáo viên Tin học Hàn Quốc (ATC) là tổ chức của giáo viên Hàn Quốc, thành lập năm 2016, chuyên tập huấn giáo viên về giáo dục tin học và công nghệ. Tại Việt Nam, chương trình do ATC VINA, pháp nhân của ATC tại Việt Nam, triển khai.</p>
+  <div class="kicker">Kết nối giáo dục Hàn Quốc - Việt Nam</div>
+  <h2>Chuẩn mực giáo dục AI &amp; STEM từ hiệp hội giáo viên Hàn Quốc.</h2>
+  <p class="lead">Thành lập năm 2016, Hiệp hội Giáo viên Tin học Hàn Quốc (ATC) là tổ chức chuyên đào tạo, bồi dưỡng giáo viên trong lĩnh vực tin học và công nghệ. Tại Việt Nam, các chương trình này được triển khai chính thức thông qua pháp nhân đại diện là ATC VINA.</p>
   <div class="stats">
     <div class="st"><b>42.558</b><span>lượt giáo viên tham gia tập huấn của ATC tại Hàn Quốc (2020–2024)</span></div>
     <div class="st"><b>23 · 218</b><span>23 chương trình, 218 khóa tập huấn tại Hàn Quốc (2020–2024)</span></div>
     <div class="st"><b>4,83/5</b><span>mức độ hài lòng của giáo viên tham gia tập huấn</span></div>
-    <div class="st st274"><b><i>274 <small>lượt giáo viên</small></i> · <i>4 <small>trường THCS–THPT</small></i></b><span>274 lượt giáo viên Hà Nội tập huấn Google Workspace (10/2025); 4 trường công lập đã ký MOU. Hai số liệu được tính riêng.</span></div>
+    <div class="st st274"><b><i>274 <small>lượt giáo viên</small></i> · <i>4 <small>trường THCS–THPT</small></i></b><span>274 lượt giáo viên Hà Nội tập huấn Google Workspace (10/2025); 4 trường công lập đã ký MOU (thống kê độc lập).</span></div>
   </div>
   <div class="gline">ATC là đơn vị tập huấn giáo viên Google for Education (Google for Education teacher-training provider).</div>
   <div class="two" style="margin-top:18px;gap:16px">
     <div class="photo" style="background-image:url(img/real17.jpg)"><span class="cap">Tập huấn giáo viên tại Hà Nội (10/2025)</span></div>
-    <div class="photo" style="background-image:url(img/cover-card-mat.jpg)"><span class="cap">Ảnh thực tế · Lớp học tại Hàn Quốc</span></div>
+    <div class="photo" style="background-image:url(img/robico-product.jpg);background-position:center 45%"><span class="cap">Ảnh thực tế · Robot RoBico dùng trong lớp</span></div>
   </div>
 
-  <p class="road1"><b>Hiện có:</b> Play Code Speak cho trẻ 5–6 tuổi và tập huấn giáo viên 12 giờ. <b>Đang phát triển:</b> phiên bản cho trẻ 7 tuổi, lập trình tiểu học (chưa mở lớp).</p>
+  <ul class="road1" style="padding-left:22px"><li><b>Chương trình hiện có:</b> Chương trình chuyển giao Play Code Speak dành cho trẻ 5–6 tuổi (bao gồm 12 giờ tập huấn giáo viên để đơn vị tự triển khai giảng dạy).</li><li><b>Đang phát triển:</b> Phiên bản dành cho trẻ 7 tuổi và chương trình lập trình bậc tiểu học (chưa triển khai mở lớp).</li></ul>
   <div id="testi" hidden style="margin-top:18px"></div>
 </div></section>
 
 <section class="problem" id="play-code-speak"><div class="wrap">
-  <div class="kicker" style="color:var(--sun)">Chương trình tiêu biểu · Play Code Speak</div>
-  <h2>Muốn robot về đích, bé phải nói tiếng Anh.</h2>
-  <p>Sáu năng lực ở trên gặp nhau trong một trò chơi. Bé nói lệnh bằng tiếng Anh, bạn cùng nhóm đặt thẻ lệnh, robot đi theo thẻ. <b style="color:var(--sun)">Luật chơi:</b> thẻ chỉ được đặt sau khi một bạn đã nói đúng lệnh bằng tiếng Anh. Không nói thì robot không đi, nên cả nhóm phải nói.</p>
+  <div class="kicker" style="color:var(--sun)">Chương trình Play Code Speak</div>
+  <h2>Học sinh sử dụng khối lệnh để đưa robot về đích, học lập trình bằng tiếng Anh.</h2>
+  <p>Sáu năng lực ở trên gặp nhau trong một bài học. Học sinh đọc to hướng đi bằng tiếng Anh (“Forward!”, “Turn left!”), tự tay đặt các khối lệnh, robot di chuyển theo các lệnh. <b style="color:var(--sun)">Luật chơi:</b> Học sinh suy nghĩ đường đi, đọc các lệnh bằng tiếng Anh và tự đặt các khối lệnh. Học sinh làm chủ suy nghĩ, được nói lên suy nghĩ và được thực hiện suy nghĩ.</p>
   <div class="mech3">
-    <figure><img src="img/step-real-1.jpg" loading="lazy" width="1000" height="1000" alt="Ảnh thực tế: các bé ngồi quanh bản đồ, tay chuẩn bị đặt thẻ lệnh"><figcaption><b>1</b> Bé nói lệnh</figcaption></figure><i>→</i>
-    <figure><img src="img/step-real-2.jpg" loading="lazy" width="1000" height="1000" alt="Ảnh thực tế: tay bé cầm robot trên các thẻ lệnh"><figcaption><b>2</b> Bạn đặt thẻ</figcaption></figure><i>→</i>
-    <figure><img src="img/step-real-3.jpg" loading="lazy" width="1000" height="1000" alt="Ảnh thực tế: robot trên bản đồ ô vuông, thẻ lệnh bên cạnh"><figcaption><b>3</b> Robot đi theo thẻ</figcaption></figure>
+    <figure><img src="img/step-cb-1.jpg" loading="lazy" width="800" height="800" alt="Ảnh thực tế: thẻ nhiệm vụ và các khối lệnh CleverBlocks trên bản đồ"><figcaption><b>1</b> Học sinh lên kế hoạch</figcaption></figure><i>→</i>
+    <figure><img src="img/step-cb-2.jpg" loading="lazy" width="800" height="800" alt="Ảnh thực tế: học sinh tự đặt khối lệnh CleverBlocks"><figcaption><b>2</b> Học sinh tự đặt khối lệnh</figcaption></figure><i>→</i>
+    <figure><img src="img/step-cb-3.jpg" loading="lazy" width="800" height="800" alt="Ảnh thực tế: robot RoBico trên bản đồ, cạnh các khối lệnh"><figcaption><b>3</b> Robot đi theo chương trình</figcaption></figure>
     <span class="cap rl">Ảnh thực tế</span>
-    <p class="rlnote">Ảnh thực tế: lớp tiểu học của ATC tại Hàn Quốc, cùng phương pháp thẻ lệnh – bản đồ – robot.</p>
+    <p class="rlnote">Ảnh thực tế: lớp tiểu học của ATC tại Hàn Quốc.</p>
   </div>
   <div class="tablewrap"><table class="cmp"><tr><th></th><th>Giờ làm quen tiếng Anh thông thường</th><th>Khi thêm Play Code Speak</th></tr>
-  <tr><td>Vai trò của trẻ</td><td data-l="Thông thường">Nghe, hát, nhắc lại theo cô</td><td data-l="Play Code Speak">Ra lệnh, lên kế hoạch, giải quyết nhiệm vụ</td></tr>
-  <tr><td>Khi nào trẻ nói</td><td data-l="Thông thường">Chủ yếu khi cô hỏi</td><td data-l="Play Code Speak">Mỗi lần đặt thẻ đều cần một câu lệnh</td></tr>
-  <tr><td>Tiếng Anh dùng để</td><td data-l="Thông thường">Làm quen từ, bài hát</td><td data-l="Play Code Speak">Điều khiển robot: không nói thì robot không đi</td></tr>
-  <tr><td>Phụ huynh thấy</td><td data-l="Thông thường">Tiết mục cuối năm</td><td data-l="Play Code Speak">3 báo cáo, cập nhật hằng tuần và ngày hội</td></tr></table></div>
-  <p class="cmpnote">Play Code Speak <b>bổ sung</b> cho giờ làm quen tiếng Anh hiện có của trường, không thay thế.</p>
+  <tr><td>Vai trò của trẻ</td><td data-l="Thông thường">Nghe, hát, nhắc lại theo cô</td><td data-l="Play Code Speak">Tự lên kế hoạch, tự đặt khối lệnh, giải quyết nhiệm vụ</td></tr>
+  <tr><td>Khi nào trẻ nói</td><td data-l="Thông thường">Chủ yếu khi cô hỏi</td><td data-l="Play Code Speak">Mỗi lần đặt lệnh, học sinh đọc tên khối bằng tiếng Anh</td></tr>
+  <tr><td>Tiếng Anh dùng để</td><td data-l="Thông thường">Làm quen từ, bài hát</td><td data-l="Play Code Speak">Cùng nhóm lên kế hoạch đường đi cho robot</td></tr>
+  <tr><td>Phụ huynh thấy</td><td data-l="Thông thường">Tiết mục cuối năm</td><td data-l="Play Code Speak">2 báo cáo giữa và cuối khóa và dự án cuối khóa</td></tr></table></div>
+  <p class="cmpnote">Play Code Speak là chương trình <b>bổ trợ</b>, giúp mở rộng trải nghiệm học tiếng Anh hiện có tại trường cùng lập trình robotics, không thay thế chương trình tiếng Anh của nhà trường.</p>
 </div></section>
 
 <section id="cach-hoc"><div class="wrap">
-  <div class="kicker">Play Code Speak · Một buổi học và chương trình 12 tuần</div>
-  <h2>30 phút, bé nào cũng đến lượt nói.</h2>
-  <figure class="banner cls"><img src="img/ai/class.jpg" loading="lazy" width="900" height="600" alt="Hình minh họa: cô giáo và bốn bé quanh bản đồ ô vuông với robot và thẻ lệnh"><span class="cap ai">Hình minh họa</span></figure>
+  <div class="kicker">Trình tự 1 buổi học và chương trình 12 tuần</div>
+  <h2>Học sinh làm chủ suy nghĩ, nói lên suy nghĩ, thực hiện suy nghĩ.</h2>
+  <figure class="banner cls"><img src="img/ai/class.jpg" loading="lazy" width="900" height="600" alt="Hình minh họa: cô giáo và bốn bé quanh bản đồ ô vuông với robot"><span class="cap ai">Hình minh họa</span></figure>
   <div class="steps">
-    <div class="step"><span class="m">5 phút</span><h3>Chào hỏi</h3><p>Bài hát chào và 3 từ của ngày.</p></div>
-    <div class="step"><span class="m">10 phút</span><h3>Nói và đặt thẻ</h3><p>Một bạn nói lệnh, một bạn đặt thẻ, robot đi theo thẻ.</p></div>
+    <div class="step"><span class="m">5 phút</span><h3>Chào hỏi và khởi động</h3><p>Hát bài hát chào hỏi kết hợp vận động. Tạo không khí vui vẻ, thu hút sự chú ý và ổn định lớp.</p></div>
+    <div class="step"><span class="m">10 phút</span><h3>Nói và đặt lệnh</h3><p>Học sinh đọc to hướng đi bằng tiếng Anh, tự đặt khối lệnh, robot chạy theo lệnh.</p></div>
     <div class="step"><span class="m">10 phút</span><h3>Nhiệm vụ của nhóm</h3><p>Cả nhóm tìm đường đưa robot về đích trên bản đồ.</p></div>
-    <div class="step"><span class="m">5 phút</span><h3>Trình bày</h3><p>Mỗi nhóm kể lại, nhận sticker và một mẫu câu để nói cùng bố mẹ ở nhà.</p></div>
+    <div class="step"><span class="m">5 phút</span><h3>Chia sẻ và củng cố</h3><p>Trình bày kết quả, nhắc lại kiến thức đã học và nhận sticker khích lệ.</p></div>
   </div>
   <details class="acc" data-dopen><summary>Chủ đề và câu tiếng Anh của 12 tuần</summary>
   <div class="tablewrap"><table class="cur">
@@ -534,12 +557,13 @@ window.SITE = {
   </table></div>
   </details>
   <div class="two" style="margin-top:8px">
-    <div class="callout"><b style="color:var(--navy)">Trong lớp, robot chỉ đi theo thẻ lệnh; chương trình không dùng chức năng nhận diện âm thanh và không ghi âm giọng nói của trẻ.</b> Lớp chỉ đặt thẻ sau khi đã nói đúng lệnh, nên bạn nào cũng phải nói. Bé nhút nhát có thể bắt đầu bằng một từ: “Go!”. <b style="color:var(--coral)">20 bé = 5–6 nhóm chơi cùng lúc;</b> trong nhóm, các bé luân phiên nói lệnh.<p class="note">2 buổi/tuần · 12 tuần · 24 buổi · 3–4 bé/robot · tối đa 20 bé/lớp. Mỗi buổi 30 phút, phù hợp khung 25–35 phút/hoạt động của Chương trình làm quen với tiếng Anh dành cho trẻ em mẫu giáo (<a href="https://vanban.chinhphu.vn/default.aspx?docid=203049&amp;pageid=27160" target="_blank" rel="noopener">Thông tư 50/2020/TT-BGDĐT</a>).</p></div>
+    <div class="callout"><b style="color:var(--navy)">Robot không nhận diện giọng nói: robot chỉ chạy theo khối lệnh bé đặt; chương trình không ghi âm giọng nói của trẻ.</b> Tiếng Anh là ngôn ngữ của hoạt động: bé đọc to từng khối lệnh khi tự đặt, nên bạn nào cũng được nói. Bé nhút nhát có thể bắt đầu bằng một từ: “Go!”. <b style="color:var(--coral)">20 bé = 5–6 nhóm chơi cùng lúc;</b> trong nhóm, các bé luân phiên tự đặt khối lệnh.<p class="note">2 buổi/tuần · 12 tuần · 24 buổi · 3–4 bé/robot · tối đa 20 bé/lớp. Mỗi buổi 30 phút, phù hợp khung 25–35 phút/hoạt động của Chương trình làm quen với tiếng Anh dành cho trẻ em mẫu giáo (<a href="https://vanban.chinhphu.vn/default.aspx?docid=203049&amp;pageid=27160" target="_blank" rel="noopener">Thông tư 50/2020/TT-BGDĐT</a>).</p></div>
     <div class="spec"><h3>Robot và an toàn</h3>
-      <figure class="rbp"><img src="img/robico-product.jpg" loading="lazy" width="1600" height="1237" alt="Ảnh thực tế: robot RoBico màu trắng, bút và hộp sản phẩm"><span class="cap rl">Ảnh thực tế · Robot RoBico</span></figure>
+      <figure class="rbp"><img src="img/robico-cleverblocks-box.jpg" loading="lazy" width="513" height="283" alt="Hộp sản phẩm robot RoBico và khối lập trình CleverBlocks"><span class="cap rl">Robot RoBico và khối lập trình CleverBlocks</span></figure>
       <div><span>Robot</span>RoBico (MARUSYSedu, Hàn Quốc)</div>
       <div><span>Độ tuổi</span>Từ 4 tuổi (theo nhà sản xuất)</div>
       <div><span>Kích thước</span>6 × 6,7 × 4,8 cm, vỏ nhựa tái chế</div>
+      <div><span>Khối lệnh</span><p style="margin:0">CleverBlocks (MARUSYSedu, Hàn Quốc): khối lệnh thật gắn bằng nam châm, không dây (pin AAA, Bluetooth); khối đang chạy sáng đèn để bé dễ tìm lỗi. <a href="https://cleverblocks.info/kr" target="_blank" rel="noopener">Trang sản phẩm</a></p></div>
       <div><span>Pin, sạc</span>Sạc USB-C, khoảng 1 giờ sử dụng sau 2 giờ sạc</div>
       <div><span>Sử dụng</span>3–4 bé/robot, giáo viên quản lý; trẻ không dùng màn hình</div>
       <div><span>Hợp quy</span><span data-slot="hopquy" class="hq">Thực hiện hợp quy theo QCVN 3:2019/BKHCN trước khi đưa vào lớp</span></div>
@@ -551,12 +575,12 @@ window.SITE = {
 
 <section id="lop-thuc-te" style="padding-top:20px"><div class="wrap">
   <div class="kicker">Ảnh thực tế từ lớp học</div>
-  <h2>Thẻ lệnh, bản đồ và robot, trong lớp học thật.</h2>
-  <p>Play Code Speak cho trẻ 5–6 tuổi dùng cùng nguyên lý: thẻ lệnh, bản đồ và robot trên sàn.</p>
+  <h2>Khối lệnh, bản đồ và robot, trong lớp học thật.</h2>
+  <p>Play Code Speak cho học sinh 5–6 tuổi trải nghiệm cùng chương trình: Học sinh làm chủ suy nghĩ, nói lên suy nghĩ, thực hiện suy nghĩ.</p>
   <div class="real3">
-    <div class="photo" role="img" aria-label="Bàn tay đặt robot cạnh các thẻ lệnh tiếng Anh trên bản đồ ô vuông" style="background-image:url(img/card-hand-robot.jpg)"><span class="cap">Thẻ lệnh tiếng Anh và robot · lớp học tại Hàn Quốc</span></div>
+    <div class="photo" role="img" aria-label="Học sinh tự đặt khối lệnh CleverBlocks, robot RoBico trên bản đồ" style="background-image:url(img/real-robico-cleverblocks.jpg)"><span class="cap">Khối lệnh CleverBlocks và robot RoBico · lớp học tại Hàn Quốc</span></div>
     <div class="photo" role="img" aria-label="Robot nhỏ màu trắng và bản đồ vạch đường trên bàn trong lớp trải nghiệm" style="background-image:url(img/robico-linemap.jpg)"><span class="cap">Robot trong lớp trải nghiệm · Hàn Quốc</span></div>
-    <div class="photo" role="img" aria-label="Các bé ngồi quanh nhiều bản đồ ô vuông có thẻ lệnh và robot" style="background-image:url(img/card-mat-wide.jpg)"><span class="cap">Mỗi nhóm một bản đồ · lớp học tại Hàn Quốc</span></div>
+    <div class="photo" role="img" aria-label="Robot RoBico màu trắng, bút và hộp sản phẩm" style="background-image:url(img/robico-product.jpg)"><span class="cap">Robot RoBico · ảnh thực tế</span></div>
   </div>
   <p class="swipehint">Vuốt ngang để xem thêm ảnh →</p>
   
@@ -567,27 +591,27 @@ window.SITE = {
   <h2>Tiến bộ của con, bố mẹ nhìn thấy được.</h2>
   <div class="two" style="margin-top:28px">
     <div>
-      <div class="li"><i>1</i><div><b>Cách ghi nhận:</b> mỗi buổi, giáo viên ghi lại số lệnh tiếng Anh của từng nhóm. Tuần 1, 6 và 12, giáo viên quan sát riêng từng bé trong một nhiệm vụ.</div></div>
-      <div class="li"><i>2</i><div><b>3 báo cáo</b> (tuần 1, 6, 12) gửi phụ huynh qua nhà trường.</div></div>
-      <div class="li"><i>3</i><div><b>Mỗi tuần</b> trong nhóm Zalo của lớp, dưới tên nhà trường: 3 câu của tuần và ảnh hoạt động (chỉ các bé có đồng ý bằng văn bản của phụ huynh).</div></div>
-      <div class="li"><i>4</i><div><b>Ngày hội cuối khóa</b> 15 phút và giấy chứng nhận “Robot Commander” cho mỗi bé.</div></div>
-      <div class="zalo"><small>Mẫu tin nhắn Zalo hằng tuần · Ví dụ minh họa</small><div class="msg"><b>[Tên trường] · Lớp 5 tuổi</b>Tuần 3: các con học “Turn left” và “Turn right”, cả nhóm đã đưa robot về nhà bạn mèo. Tối nay bố mẹ hỏi con: “What did the robot do today?”</div></div>
+      <div class="li"><i>1</i><div><b>Cách ghi nhận:</b> Mỗi buổi giáo viên ghi lại số câu lệnh tiếng Anh của học sinh đã học.</div></div>
+      <div class="li"><i>2</i><div><b>Mỗi tuần:</b> gửi mẫu câu học sinh đã học và hình ảnh học sinh tham gia (chỉ các bé có đồng ý bằng văn bản của phụ huynh).</div></div>
+      <div class="li"><i>3</i><div><b>2 báo cáo</b> (tuần 6, 12) gửi báo cáo phụ huynh.</div></div>
+      <div class="li"><i>4</i><div><b>Ngày hội cuối khóa:</b> học sinh tự tạo nhiệm vụ của mình, thực hiện nhiệm vụ và nói về nhiệm vụ. Học sinh nhận giấy chứng nhận “Robot Commander”.</div></div>
+      <div class="zalo"><small>Mẫu tin nhắn Zalo hằng tuần · Ví dụ minh họa</small><div class="msg"><b>Tên trường · Lớp 5 tuổi</b>Tuần 3: các con học “Turn left” và “Turn right”, cả nhóm đã đưa robot về nhà bạn mèo. Tối nay bố mẹ hỏi con: “What did the robot do today?”</div></div>
     </div>
     <div>
       <div class="report"><div class="hd">Báo cáo tuần 6/12<span>Ví dụ minh họa</span></div>
         <div class="r"><small>Bé · Lớp</small>Bé Minh An · Lớp 5 tuổi</div>
         <div class="r"><small>Câu bé đã tự nói</small>“Go forward!” · “Turn left!” · “Stop!” · “Help the cat!”</div>
-        <div class="r"><small>Số lần bé tự nói lệnh (nhiệm vụ quan sát)</small>Tuần 1: 3 lần → Tuần 6: 8 lần</div>
-        <div class="r"><small>Bé làm tốt</small>Chờ đến lượt và nhắc bạn đặt đúng thẻ.</div>
+        <div class="r"><small>Số lệnh tiếng Anh bé tự dùng (quan sát)</small>Tuần 1: 3 lần → Tuần 6: 8 lần</div>
+        <div class="r"><small>Bé làm tốt</small>Chờ đến lượt và tự đặt đúng khối lệnh của mình.</div>
         <div class="r"><small>Bé sẽ thử tiếp</small>Nói cả câu: “Turn left, please.”</div>
         <div class="r"><small>Ở nhà, bố mẹ hỏi con</small>“What did the robot do today?”</div></div>
-      <div class="kit"><h3>Bộ truyền thông cho trường</h3>Poster A2, tờ gấp cho phụ huynh, mẫu tin nhắn Zalo và video ngắn sau ngày hội (khi phụ huynh đồng ý), đều mang tên trường.</div>
+      <div class="kit"><h3>Bộ truyền thông cho trường</h3>ATC VINA hỗ trợ nhà trường xây dựng bộ tài liệu truyền thông mang nhận diện và tên trường, bao gồm:<ul style="margin:6px 0 0;padding-left:20px"><li>Poster giới thiệu chương trình khổ A2.</li><li>Tờ giới thiệu chương trình dành cho phụ huynh.</li><li>Mẫu tin nhắn Zalo thông báo và giới thiệu chương trình.</li><li>Video ngắn ghi lại hoạt động trong ngày hội trải nghiệm (chỉ thực hiện và sử dụng hình ảnh khi có sự đồng ý của phụ huynh).</li></ul></div>
     </div>
   </div>
   <div class="pdl pdl2"><a class="dl" href="files/PlayCodeSpeak-mau-bao-cao-phu-huynh.pdf" download><img src="img/thumb-bao-cao.png" width="58" height="82" alt="Trang đầu mẫu báo cáo phụ huynh" loading="lazy"><span><b>Tải mẫu báo cáo phụ huynh (PDF)</b>Bản trống, 1 trang, để in hoặc điền</span></a>
     <a class="dl" href="files/PlayCodeSpeak-giao-an-buoi-1.pdf" target="_blank" rel="noopener"><img src="img/thumb-giao-an.png" width="58" height="82" alt="Trang đầu giáo án buổi 1" loading="lazy"><span><b>Xem giáo án buổi 1</b>Hello Robot · 30 phút · 1 trang (PDF)</span></a></div>
   <div class="promise"><b>Điều chúng tôi cam kết:</b> chúng tôi không hứa “nói như người bản xứ sau vài tuần”. Chúng tôi cho bố mẹ thấy con tự nói nhiều hơn, bằng số liệu quan sát và bằng chính ngày hội cuối khóa.</div>
-  <div class="ctaband"><p>Xem tận tay robot và thẻ lệnh<small>Demo miễn phí cho Ban Giám hiệu và giáo viên, không ràng buộc</small></p><div class="b"><a class="btn" href="#dang-ky">Đăng ký demo</a><a class="btn zalo" data-href="zaloUrl" href="#dang-ky" hidden data-show="zaloUrl">Nhắn Zalo</a></div></div>
+  <div class="ctaband"><p>Xem tận tay robot và khối lệnh<small>Demo miễn phí cho Ban Giám hiệu và giáo viên, không bắt buộc hợp tác</small></p><div class="b"><a class="btn" href="#dang-ky">Đăng ký demo</a><a class="btn zalo" href="https://zalo.me/0965395531" target="_blank" rel="noopener">Nhắn Zalo</a></div></div>
 </div></section>
 
 <section id="giao-vien"><div class="wrap">
@@ -595,9 +619,9 @@ window.SITE = {
   <h2>Vì sao Quý trường nên bắt đầu từ năm học này.</h2>
   <h3 class="chkh">Bốn lợi ích cho nhà trường</h3>
   <div class="gain4 cklist">
-    <div><details class="gi" data-dopen><summary>Khác biệt khi tuyển sinh</summary><p>Một chương trình AI – STEM – tiếng Anh có nội dung rõ ràng để giới thiệu với phụ huynh, kèm bộ truyền thông mang tên trường.</p></details></div>
-    <div><details class="gi" data-dopen><summary>Giáo viên được nâng chuyên môn</summary><p>Giáo viên của trường được tập huấn 12 giờ và cùng dạy khóa đầu, chuyên môn ở lại trường.</p></details></div>
-    <div><details class="gi" data-dopen><summary>Có người đồng hành</summary><p>Giáo án 24 buổi, robot và học liệu hỗ trợ theo thỏa thuận, mẫu báo cáo phụ huynh, dự giờ hỗ trợ mỗi quý.</p></details></div>
+    <div><details class="gi" data-dopen><summary>Tạo lợi thế tuyển sinh</summary><p>Một chương trình AI – STEM – tiếng Anh có nội dung rõ ràng để giới thiệu với phụ huynh, kèm bộ truyền thông mang tên trường.</p></details></div>
+    <div><details class="gi" data-dopen><summary>Nâng cao chuyên môn giáo viên</summary><p>Giáo viên được tập huấn 12 giờ, đồng giảng khóa đầu và chuyển giao chuyên môn để chủ động triển khai tại trường.</p></details></div>
+    <div><details class="gi" data-dopen><summary>Đồng hành cùng Nhà trường</summary><p>Cung cấp giáo án 24 buổi, robot và học liệu theo thỏa thuận; hỗ trợ báo cáo phụ huynh và dự giờ chuyên môn định kỳ mỗi quý.</p></details></div>
     <div><details class="gi" data-dopen><summary>Không xáo trộn lịch học</summary><p>Đến trước 15 phút, dạy 30 phút, thu dọn trong 5 phút. Một phòng học, tối đa 20 bé.</p></details></div>
   </div>
   <h3 class="sub3">Chuyên môn được giữ lại tại trường</h3>
@@ -612,12 +636,12 @@ window.SITE = {
       <table class="tr">
         <tr><td>Trẻ 5–6 tuổi học ngôn ngữ qua vận động và trò chơi</td><td>2 giờ</td></tr>
         <tr><td>Quy trình buổi học 30 phút, thực hành từng bước</td><td>3 giờ</td></tr>
-        <tr><td>Robot, thẻ lệnh, bản đồ: cách dùng, bảo quản, an toàn</td><td>2 giờ</td></tr>
+        <tr><td>Robot, khối lệnh, bản đồ: cách dùng, bảo quản, an toàn</td><td>2 giờ</td></tr>
         <tr><td>Câu lệnh tiếng Anh trong lớp học, phát âm cơ bản</td><td>2 giờ</td></tr>
         <tr><td>Quan sát, ghi nhận và viết báo cáo cho phụ huynh</td><td>2 giờ</td></tr>
         <tr><td>Dạy thử có góp ý</td><td>1 giờ</td></tr>
       </table></details>
-      <p class="note" style="font-size:15px">Tài liệu: giáo án 24 buổi (tiếng Việt, kèm câu tiếng Anh mẫu), bộ thẻ lệnh, phiếu quan sát, mẫu báo cáo.</p>
+      <p class="note" style="font-size:15px">Tài liệu: giáo án 24 buổi (tiếng Việt, kèm câu tiếng Anh mẫu), bộ khối lệnh, phiếu quan sát, mẫu báo cáo.</p>
     </div>
     <div class="photo" style="background-image:url(img/ai/teacher.jpg);min-height:340px"><span class="cap ai">Hình minh họa</span></div>
   </div>
@@ -630,22 +654,22 @@ window.SITE = {
   <div class="kicker">Bắt đầu và các hình thức hợp tác</div>
   <h2>Bắt đầu từ một buổi demo miễn phí cho Ban Giám hiệu và giáo viên.</h2>
   <div class="trial">
-    <div class="tg">Miễn phí · dành cho Ban Giám hiệu và giáo viên · trực tiếp tại trường hoặc online 15–20 phút · 1 lần/trường · không ràng buộc</div>
+    <div class="tg">Miễn phí · dành cho Ban Giám hiệu và giáo viên · trực tiếp tại trường, online hoặc qua video giới thiệu · 1 lần/trường · không bắt buộc hợp tác</div>
     <h3>Ban Giám hiệu nhận được gì?</h3>
     <div class="rows">
-      <div><b>Xem tận tay</b>Tự thử một vòng: nói lệnh bằng tiếng Anh, đặt thẻ lệnh, xem robot đi theo thẻ trên bản đồ.</div>
+      <div><b>Xem tận tay</b>Tự thử một vòng: đặt khối lệnh, đọc tên khối lệnh bằng tiếng Anh, xem robot chạy theo lệnh trên bản đồ.</div>
       <div><b>Tư vấn theo trường</b>Cùng trao đổi cách đưa chương trình vào trường: giờ học chính, CLB ngoài giờ hoặc tập huấn giáo viên.</div>
-      <div><b>Tài liệu mang về</b>Giáo án buổi 1 và mẫu báo cáo phụ huynh (PDF), để Quý trường xem trước khi quyết định.</div>
+      <div><b>Video và tài liệu</b>Video giới thiệu giáo cụ, robot mẫu; giáo án buổi 1 và mẫu báo cáo phụ huynh (PDF), để Quý trường xem trước khi quyết định.</div>
     </div>
   </div>
   <div class="assure cklist">
-    <div><details class="gi" data-dopen><summary>Không xáo trộn, không thêm việc</summary><p>Demo chỉ 15–20 phút, trực tiếp tại trường hoặc online, vào giờ Ban Giám hiệu và giáo viên thuận tiện. Không cần có trẻ tham gia, không cần xin ý kiến phụ huynh.</p></details></div>
-    <div><details class="gi" data-dopen><summary>Gửi trước buổi demo</summary><p>Nội dung buổi demo · thông tin robot do nhà sản xuất công bố · giáo án buổi 1 và mẫu báo cáo phụ huynh để xem trước.</p></details></div>
-    <div><details class="gi" data-dopen><summary>Không ràng buộc</summary><p>Sau buổi demo, chúng tôi chỉ liên hệ lại một lần. Quyết định hoàn toàn thuộc về nhà trường.</p></details></div>
+    <div><details class="gi" data-dopen><summary>Không xáo trộn, không thêm việc</summary><p>Demo trực tiếp tại trường hoặc online, vào giờ Ban Giám hiệu và giáo viên thuận tiện; có video giới thiệu giáo cụ, robot mẫu để xem trước. Không cần có trẻ tham gia, không cần xin ý kiến phụ huynh.</p></details></div>
+    <div><details class="gi" data-dopen><summary>Gửi trước buổi demo</summary><p>Video giới thiệu giáo cụ, robot mẫu · nội dung buổi demo · thông tin robot do nhà sản xuất công bố · giáo án buổi 1 và mẫu báo cáo phụ huynh để xem trước.</p></details></div>
+    <div><details class="gi" data-dopen><summary>Không bắt buộc hợp tác</summary><p>Sau buổi demo, nhà trường không phải ký kết gì; chúng tôi chỉ liên hệ lại một lần để hỏi ý kiến. Quyết định hoàn toàn thuộc về nhà trường.</p></details></div>
   </div>
   <details class="acc" data-dopen><summary>Ba hình thức hợp tác</summary>
   <div class="models">
-    <div class="model"><small>HÌNH THỨC 1</small><h3>Cùng dạy trong giờ học chính</h3><ul><li>24 buổi/12 tuần</li><li>Robot, học liệu hỗ trợ theo thỏa thuận</li><li>3 báo cáo, ngày hội cuối khóa</li></ul></div>
+    <div class="model"><small>HÌNH THỨC 1</small><h3>Cùng dạy trong giờ học chính</h3><ul><li>24 buổi/12 tuần</li><li>Robot, học liệu hỗ trợ theo thỏa thuận</li><li>2 báo cáo (giữa và cuối khóa), ngày hội cuối khóa</li></ul></div>
     <div class="model hl"><small>HÌNH THỨC 2</small><h3>CLB ngoài giờ do trường và ATC VINA phối hợp tổ chức</h3><ul><li>Phụ huynh đăng ký tự nguyện, 8–12 bé/lớp</li><li>Học phí tính theo từng bé</li><li class="k">Trường không mất chi phí ban đầu</li><li>Mức thu/bé do trường quyết định và niêm yết</li></ul></div>
     <div class="model"><small>HÌNH THỨC 3</small><h3>Tập huấn và chuyển giao chương trình</h3><ul><li>12 giờ tập huấn, tối đa 10 giáo viên</li><li>Giáo án 24 buổi</li><li>Dự giờ hỗ trợ mỗi quý</li></ul></div>
   </div>
@@ -659,7 +683,7 @@ window.SITE = {
       <li>Lớp cuối tuần (24 buổi: 12 tuần × 2 buổi hoặc 24 tuần × 1 buổi) hoặc khóa hè, theo hình thức tập huấn và chuyển giao. Phiên bản cho trẻ 7 tuổi đang phát triển.</li>
       <li>Demo giáo cụ miễn phí cho chủ trung tâm và giáo viên (trực tiếp hoặc online); buổi giới thiệu cho phụ huynh mới do trung tâm tự tổ chức, chúng tôi gợi ý cách giới thiệu chương trình.</li>
       <li>Giáo viên của trung tâm dạy ngay sau 12 giờ tập huấn; ATC VINA dự giờ hỗ trợ mỗi quý.</li>
-      <li>Giáo án, thẻ lệnh, phiếu quan sát và mẫu báo cáo phụ huynh có sẵn; robot hỗ trợ theo thỏa thuận hợp tác.</li>
+      <li>Giáo án, khối lệnh, phiếu quan sát và mẫu báo cáo phụ huynh có sẵn; robot hỗ trợ theo thỏa thuận hợp tác.</li>
     </ul>
   </div>
 </div></section>
@@ -670,7 +694,7 @@ window.SITE = {
   <p class="lead">Play Code Speak được dạy tại trường mầm non và trung tâm tiếng Anh, không bán lớp lẻ cho từng gia đình. Bố mẹ có thể giúp theo ba bước:</p>
   <div class="p3s">
     <div><i>1</i><b>Gửi trang này cho cô chủ nhiệm</b><p>Hoặc chia sẻ vào nhóm Zalo phụ huynh của lớp.</p></div>
-    <div><i>2</i><b>Để lại tên trường của con</b><p>Chọn “Phụ huynh” trong mẫu đăng ký bên dưới. Chúng tôi liên hệ nhà trường, không liên hệ thêm bố mẹ nếu bố mẹ không muốn.</p></div>
+    <div><i>2</i><b>Cho chúng tôi biết tên trường của con</b><p>Nhắn Zalo hoặc gọi số ở mục liên hệ bên dưới, nói rõ bạn là phụ huynh. Chúng tôi liên hệ nhà trường, không liên hệ thêm bố mẹ nếu bố mẹ không muốn.</p></div>
     <div><i>3</i><b>Nhà trường quyết định</b><p>Nếu trường quan tâm và quyết định triển khai, bố mẹ nhận thông báo từ trường như mọi hoạt động khác.</p></div>
   </div>
   <div class="pdl">
@@ -682,29 +706,16 @@ window.SITE = {
 <section class="formsec" id="dang-ky"><div class="wrap formgrid">
   <div>
     <div class="kicker">Đăng ký demo miễn phí</div>
-    <p class="recruit">Tuyển trường thí điểm đầu tiên tại Hà Nội</p>
-    <h2>Mời Ban Giám hiệu và giáo viên xem tận tay chương trình.</h2>
-    <p class="lead">Để lại vài thông tin, chúng tôi liên hệ trong cùng ngày làm việc để chọn lịch demo trực tiếp tại trường hoặc online (15–20 phút).</p>
-    <div class="contact-list" hidden data-show="zaloName|hotline|email">
-      <div><b>Người phụ trách</b><span data-slot="contactPerson" class="slot">Bộ phận hợp tác trường học</span></div>
-      <div hidden data-show="zaloName"><b>Zalo</b><span data-slot="zaloName" class="slot"></span></div>
-      <div hidden data-show="hotline"><b>Hotline</b><span data-slot="hotline" class="slot"></span></div>
-      <div hidden data-show="email"><b>Email</b><span data-slot="email" class="slot"></span></div>
-    </div>
+    <p class="recruit">Cơ hội trở thành trường thí điểm đầu tiên tại Hà Nội</p>
+    <h2>Trải nghiệm chương trình giáo dục AI và STEM đến từ Hàn Quốc</h2>
+    <p class="lead">Đăng ký thông tin ngay! ATC VINA sẽ liên hệ tư vấn và sắp xếp buổi demo trực tiếp tại trường hoặc trực tuyến theo thời gian phù hợp. Nhà trường cũng có thể xem trước video giới thiệu giáo cụ và robot mẫu.</p>
   </div>
-  <form id="f" novalidate>
-    <label>Tôi là <span class="req">*</span><select name="role" id="role" required><option value="">Chọn</option><option value="mam-non-cong-lap">Trường mầm non công lập</option><option value="mam-non-tu-thuc">Trường mầm non tư thục / quốc tế</option><option value="trung-tam">Trung tâm tiếng Anh</option><option value="phu-huynh">Phụ huynh (giới thiệu cho trường của con)</option></select></label>
-    <label>Họ tên người liên hệ <span class="req">*</span><input name="name" required autocomplete="name"></label>
-    <label>Tên trường / trung tâm <span class="req">*</span><input name="school" required></label>
-    <label>Số điện thoại (Zalo) <span class="req">*</span><input name="phone" type="tel" required autocomplete="tel"></label>
-    <label>Phường / xã <span class="req">*</span><input name="ward" required placeholder="Ví dụ: Phường Cầu Giấy"></label>
-    <label class="nk">Số trẻ 5–6 tuổi (ước tính)<input name="kids56" type="number" min="0" inputmode="numeric" placeholder="Ví dụ: 60"></label>
-    <label class="chk"><input type="checkbox" name="consent" required><span>Tôi đồng ý để ATC VINA xử lý các thông tin trên nhằm liên hệ và sắp xếp buổi demo, theo <a href="privacy.html">Chính sách bảo vệ dữ liệu cá nhân</a>. *</span></label>
-    <label class="chk"><input type="checkbox" name="marketing"><span>Tôi đồng ý nhận thông tin về chương trình qua Zalo, email hoặc điện thoại. Tôi có thể từ chối bất cứ lúc nào.</span></label>
-    <button class="btn" type="submit" style="width:100%">Gửi đăng ký</button>
-    <p id="fmsg"></p>
-  </form>
-  <p class="cline" hidden data-show="zaloName|hotline"><b>Liên hệ:</b> Bộ phận hợp tác trường học · <span data-show="hotline" hidden>Hotline <span data-slot="hotline" class="slot"></span></span><span data-show="zaloName" hidden> · Zalo <span data-slot="zaloName" class="slot"></span></span></p>
+  <div class="contactcard">
+    <a class="btn cbtn" href="tel:+84965395531"><svg width="22" height="22" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M6.6 10.8a15 15 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z"/></svg>Gọi 0965 395 531</a>
+    <a class="btn zalo cbtn" href="https://zalo.me/0965395531" target="_blank" rel="noopener">Nhắn Zalo 0965 395 531</a>
+    <a class="btn ghost cbtn" href="mailto:edu-vina@ssem.re.kr?subject=%C4%90%C4%83ng%20k%C3%BD%20demo%20Play%20Code%20Speak">Gửi email edu-vina@ssem.re.kr</a>
+    <p class="cnote">Khi liên hệ, vui lòng cho biết tên trường / trung tâm, họ tên người liên hệ và phường / xã. Thông tin được xử lý theo <a href="privacy.html">Chính sách bảo vệ dữ liệu cá nhân</a>.</p>
+  </div>
 </div></section>
 
 <section id="faq"><div class="wrap">
@@ -712,21 +723,20 @@ window.SITE = {
   <h2>Câu hỏi thường gặp</h2>
   <div style="margin-top:20px">
     <h3 class="fq">Phụ huynh hỏi</h3>
-    <details><summary>Con chưa biết tiếng Anh có học được không?</summary><p>Được. Con bắt đầu bằng một từ (“Go!”, “Stop!”), rồi đến cả câu. Mỗi tuần chỉ 3 câu mới, lặp lại qua trò chơi; giáo viên không ép, mỗi con tiến theo nhịp của mình.</p></details>
+    <details><summary>Con chưa biết tiếng Anh có học được không?</summary><p>Được. Con sẽ bắt đầu với những từ vựng tiếng Anh cơ bản như “Go!”, “Stop!”,... Sau đó, con được làm quen với các mẫu câu giao tiếp đơn giản theo từng chủ đề khác nhau. Thông qua các trò chơi và hoạt động tương tác cùng robot RoBico, con sẽ dần ghi nhớ và tự tin sử dụng tiếng Anh một cách tự nhiên, phù hợp với khả năng và tốc độ tiếp thu của mình.</p></details>
     <details><summary>Học phí bao nhiêu, đóng cho ai?</summary><p>Mức thu/bé (nếu lớp có thu) do nhà trường quyết định và niêm yết; đã gồm robot, học liệu và báo cáo. Bố mẹ không cần mua robot, máy tính bảng hay ứng dụng.</p></details>
-    <details><summary>Con nghỉ buổi thì sao?</summary><p>Mỗi buổi là một nhiệm vụ trọn vẹn, nên buổi sau con vẫn theo kịp. 3 câu tiếng Anh của tuần được gửi trong nhóm Zalo của lớp để bố mẹ ôn cùng con ở nhà.</p></details>
     <details class="acc facc" data-dopen><summary>Nhà trường hỏi (12 câu)</summary>
     <details><summary>Trẻ 5–6 tuổi học AI có sớm quá không?</summary><p>Bé không dùng công cụ AI và không học trên màn hình. Bé học nền móng: hiểu máy móc làm theo lệnh do con người tạo ra, suy nghĩ từng bước, hợp tác và tự tin nói tiếng Anh. Đây là những gì giáo dục AI ở trường phổ thông sẽ cần, khi nội dung giáo dục AI được triển khai từ cấp tiểu học (Quyết định 2422/QĐ-BGDĐT).</p></details>
     <details><summary>Vì sao lại là giáo dục từ Hàn Quốc?</summary><p>Hàn Quốc đã tăng gấp đôi giờ Tin học, gồm lập trình và trí tuệ nhân tạo, trong chương trình giáo dục quốc gia từ năm 2025. ATC là tổ chức của giáo viên Hàn Quốc, đã tập huấn 42.558 lượt giáo viên tại Hàn Quốc (2020–2024). Chương trình tại Hà Nội do ATC VINA triển khai.</p></details>
-    <details><summary>Robot có nghe được giọng nói của bé không?</summary><p>Trong lớp, robot chỉ đi theo thẻ lệnh; chương trình không dùng chức năng nhận diện âm thanh. Bé nói lệnh bằng tiếng Anh, bạn cùng nhóm đặt thẻ lệnh và robot đi theo thẻ. Quy tắc của lớp là chỉ đặt thẻ sau khi đã nói đúng lệnh, nên bạn nào cũng phải nói.</p></details>
-    <details><summary>Ai dạy phần tiếng Anh?</summary><p>Hình thức 1–2: khóa đầu, giáo viên tiếng Anh của trường dẫn phần tiếng Anh, giáo viên STEM của ATC VINA dẫn phần robot; từ khóa sau, giáo viên của trường dạy cả buổi. Hình thức 3: giáo viên của trường dạy ngay sau 12 giờ tập huấn. ATC VINA dự giờ hỗ trợ mỗi quý. Ở trung tâm tiếng Anh: giáo viên của trung tâm dạy ngay sau 12 giờ tập huấn.</p></details>
-    <details><summary>Trẻ có dùng màn hình không?</summary><p>Không. Bé học bằng lời nói, thẻ lệnh và robot trên sàn, không cần tài khoản hay ứng dụng.</p></details>
-    <details><summary>Buổi demo có làm xáo trộn lịch của trường không?</summary><p>Không. Demo chỉ 15–20 phút, trực tiếp tại trường hoặc online, vào giờ Ban Giám hiệu và giáo viên thuận tiện. Không cần có trẻ tham gia.</p></details>
-    <details><summary>Trường cần chuẩn bị gì trước khi xem demo?</summary><p>Không cần hồ sơ hay thông báo gửi phụ huynh. Chúng tôi gửi trước nội dung buổi demo và thông tin robot do nhà sản xuất công bố.</p></details>
+    <details><summary>Robot có nghe được giọng nói của bé không?</summary><p>Không. Robot không có chức năng nhận diện giọng nói mà hoạt động dựa trên các khối lệnh (CleverBlock) do bé tự sắp xếp. Chương trình cũng không ghi âm giọng nói của trẻ. Tiếng Anh được lồng ghép xuyên suốt các hoạt động: bé đọc to các câu lệnh chỉ hướng như “Forward!”, “Turn left!” khi lựa chọn và sắp xếp các khối lệnh. Nhờ đó, mọi bé đều có cơ hội thực hành và làm quen với tiếng Anh một cách tự nhiên.</p></details>
+    <details><summary>Ai sẽ phụ trách giảng dạy phần tiếng Anh trong khóa học?</summary><p>Tùy theo hình thức triển khai, giáo viên phụ trách sẽ có sự khác nhau:</p><ul style="padding-left:22px;margin:0 0 12px"><li><b>Hình thức 1 và 2:</b> Trong khóa học đầu tiên, giáo viên tiếng Anh của trường phụ trách phần tiếng Anh, kết hợp cùng giáo viên STEM của ATC VINA hướng dẫn các hoạt động với robot. Từ các khóa tiếp theo, giáo viên của trường sẽ đảm nhiệm toàn bộ buổi học.</li><li><b>Hình thức 3:</b> Giáo viên của trường trực tiếp giảng dạy toàn bộ chương trình sau khi hoàn thành 12 giờ tập huấn. ATC VINA sẽ định kỳ dự giờ và hỗ trợ chuyên môn mỗi quý.</li><li><b>Tại trung tâm tiếng Anh:</b> Giáo viên của trung tâm sẽ trực tiếp giảng dạy chương trình sau khi hoàn thành 12 giờ tập huấn.</li></ul></details>
+    <details><summary>Trẻ có dùng màn hình không?</summary><p>Không. Bé học thông qua giao tiếp, sử dụng các khối lệnh (CleverBlock) và trực tiếp tương tác với robot. Toàn bộ hoạt động đều được thiết kế theo hướng trải nghiệm thực hành, không yêu cầu trẻ sử dụng thiết bị điện tử.</p></details>
+    <details><summary>Buổi học demo có ảnh hưởng đến lịch trình và hoạt động thường ngày của nhà trường không?</summary><p>Không. ATC VINA linh hoạt tổ chức buổi demo trực tiếp tại trường hoặc trực tuyến, tùy theo thời gian phù hợp với Ban Giám hiệu và giáo viên. Nhà trường cũng được cung cấp video giới thiệu chương trình, giáo cụ và robot mẫu để tìm hiểu trước. Đặc biệt, buổi demo không yêu cầu học sinh tham gia, nên không làm ảnh hưởng đến lịch học và các hoạt động thường ngày của trường.</p></details>
+    <details><summary>Trường cần chuẩn bị gì trước khi xem demo?</summary><p>Nhà trường không cần chuẩn bị hồ sơ hay gửi thông báo trước đến phụ huynh. ATC VINA sẽ chủ động cung cấp trước nội dung buổi demo và các thông tin giới thiệu về robot theo tài liệu chính thức từ nhà sản xuất để Ban Giám hiệu và giáo viên thuận tiện tìm hiểu, tham khảo.</p></details>
     <details><summary>Robot và học liệu được cung cấp thế nào?</summary><p>Điều kiện cung cấp robot và học liệu được trao đổi và thống nhất khi hợp tác; Quý trường không cần quyết định gì trước buổi demo.</p></details>
-    <details><summary>Sau buổi demo, trường có bị ràng buộc gì không?</summary><p>Không. Sau buổi demo, chúng tôi chỉ liên hệ lại một lần. Demo miễn phí, 1 lần/trường, không cam kết.</p></details>
+    <details><summary>Sau buổi demo, nhà trường có phải cam kết hay chịu bất kỳ ràng buộc nào không?</summary><p>Không. Buổi demo hoàn toàn miễn phí, được tổ chức tối đa một lần tại mỗi trường và không đi kèm bất kỳ cam kết hay nghĩa vụ đăng ký nào. Sau buổi demo, ATC VINA chỉ liên hệ lại một lần để ghi nhận ý kiến phản hồi và trao đổi thêm nếu nhà trường có nhu cầu.</p></details>
     <details><summary>Ảnh và dữ liệu của trẻ được xử lý thế nào?</summary><p>Chỉ chụp ảnh, quay video khi phụ huynh đồng ý bằng văn bản; bé không đồng ý vẫn học bình thường. Ảnh chỉ dùng đúng mục đích đã ghi và được xóa khi phụ huynh yêu cầu.</p></details>
-    <details><summary>Bé nhút nhát, không chịu nói thì sao?</summary><p>Bé bắt đầu bằng việc đặt thẻ cho bạn, rồi nói một từ (“Go!”), rồi cả câu. Giáo viên không ép; mỗi bé tiến theo nhịp của mình.</p></details>
+    <details><summary>Nếu bé nhút nhát hoặc chưa tự tin giao tiếp thì có thể tham gia khóa học không?</summary><p>Hoàn toàn có thể. Bé được khuyến khích làm quen với hoạt động theo từng bước, bắt đầu từ việc quan sát, tự lựa chọn và sắp xếp các khối lệnh (CleverBlock), sau đó tập nói những từ tiếng Anh đơn giản như “Go!”, “Stop!” và dần làm quen với các câu giao tiếp hoàn chỉnh. Thông qua trò chơi và hoạt động tương tác cùng robot RoBico, bé có nhiều cơ hội thực hành trong môi trường vui vẻ, thân thiện. Giáo viên luôn khuyến khích và hỗ trợ, không tạo áp lực, giúp mỗi bé tự tin thể hiện bản thân theo tốc độ tiếp thu riêng.</p></details>
     <details><summary>Sau một khóa thì sao?</summary><p>Trường có thể tiếp tục cùng dạy, hoặc nhận chuyển giao để giáo viên của trường tự vận hành.</p></details>
     </details>
   </div>
@@ -754,14 +764,14 @@ window.SITE = {
 <footer><div class="wrap">
   <div class="grid">
     <div><div class="logo flogo"><img src="img/atc_logo.png" alt="ATC"><span>Hiệp hội Giáo viên<br>Tin học Hàn Quốc</span></div><p><b>Giáo dục AI · STEM từ Hàn Quốc</b><br>Chương trình tiêu biểu: Play Code Speak<br>Đơn vị triển khai: ATC VINA INVESTMENT AND DEVELOPMENT CO., LTD., pháp nhân tại Việt Nam của Hiệp hội Giáo viên Tin học (ATC, Hàn Quốc).</p></div>
-    <div><b>Liên hệ</b><p class="dark"><a href="#dang-ky">gửi mẫu đăng ký, chúng tôi gọi lại trong ngày làm việc →</a><span data-show="hotline" hidden><br>Hotline <span data-slot="hotline" class="slot"></span></span><span data-show="zaloName" hidden><br>Zalo <span data-slot="zaloName" class="slot"></span></span><span data-show="email" hidden><br>Email <span data-slot="email" class="slot"></span></span><span data-show="address" hidden><br><span data-slot="address" class="slot"></span></span></p></div>
-    <div><b>Thông tin</b><p><a href="#nguon">Nguồn &amp; văn bản</a><br><a href="privacy.html">Chính sách bảo vệ dữ liệu cá nhân</a><br>www.hicomputing.org</p></div>
+    <div><b>Liên hệ</b><p class="dark"><a href="#dang-ky">Đăng ký demo: gọi, nhắn Zalo hoặc gửi email →</a><br>Hotline <a href="tel:+84965395531">0965 395 531</a><br>Zalo <a href="https://zalo.me/0965395531" target="_blank" rel="noopener">0965 395 531</a><br>Email <a href="mailto:edu-vina@ssem.re.kr">edu-vina@ssem.re.kr</a></p></div>
+    <div><b>Thông tin</b><p><a href="#nguon">Nguồn &amp; văn bản</a><br><a href="privacy.html">Chính sách bảo vệ dữ liệu cá nhân</a><br>www.atcvina.com.vn</p></div>
   </div>
-  <div class="tm">Ghi chú hình ảnh: “Ảnh thực tế” là hoạt động của ATC tại Hàn Quốc (học sinh tiểu học, không có mặt bé; robot dạng khối trong ảnh lớp học khác với RoBico dùng tại lớp, ảnh RoBico ở mục “Robot và an toàn”; ảnh bước 1 chụp lúc các bé chuẩn bị đặt thẻ, không phải khoảnh khắc nói lệnh), trừ ảnh tập huấn giáo viên chụp tại Hà Nội và ảnh sản phẩm RoBico; “Hình minh họa” do AI tạo. Google và Google for Education là nhãn hiệu của Google LLC.</div>
+  <div class="tm">Ghi chú hình ảnh: “Ảnh thực tế” là hoạt động của ATC tại Hàn Quốc (học sinh tiểu học), ảnh sản phẩm RoBico và CleverBlocks, trừ ảnh tập huấn giáo viên chụp tại Hà Nội; “Hình minh họa” do AI tạo. Google và Google for Education là nhãn hiệu của Google LLC. Cập nhật: 14/12/2026.</div>
 </div></footer>
 
 <a class="fab" href="#dang-ky">Đăng ký demo</a>
-<div class="mbar"><a class="z" href="#dang-ky">Đăng ký demo</a><a class="p" hidden data-show="hotline" data-tel="hotline" href="#dang-ky" aria-label="Gọi"><svg width="22" height="22" viewBox="0 0 24 24" fill="#1E2F4D"><path d="M6.6 10.8a15 15 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z"/></svg></a></div>
+<div class="mbar"><a class="z" href="#dang-ky">Đăng ký demo</a><a class="p" href="tel:+84965395531" aria-label="Gọi 0965 395 531"><svg width="22" height="22" viewBox="0 0 24 24" fill="#1E2F4D"><path d="M6.6 10.8a15 15 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z"/></svg></a></div>
 
 <script>
 (function(){
@@ -772,15 +782,8 @@ window.SITE = {
   document.querySelectorAll('[data-tel]').forEach(function(el){var v=S[el.dataset.tel];if(v){el.href='tel:'+v.replace(/\s/g,'');}});
   if(S.videoUrl){document.getElementById('videosec').hidden=false;var w=document.getElementById('video');w.innerHTML=/\.mp4($|\?)/.test(S.videoUrl)?'<div class="vframe"><video controls playsinline src="'+S.videoUrl+'"></video></div>':'<div class="vframe"><iframe src="'+S.videoUrl+'" allowfullscreen title="Video lớp học"></iframe></div>';}
   if(S.testimonial){var t=S.testimonial,b=document.getElementById('testi');b.hidden=false;b.className='promise';b.innerHTML='“'+t.quote+'”<br><b>'+t.name+'</b>, '+t.role+', '+t.school;}
-  var f=document.getElementById('f'),m=document.getElementById('fmsg');
-  f.addEventListener('submit',function(e){e.preventDefault();
-    if(!f.checkValidity()){m.style.display='block';m.style.color='#C94E2D';m.textContent='Vui lòng điền đủ các ô có dấu * và đánh dấu ô đồng ý.';return;}
-    if(!S.formEndpoint){m.style.display='block';m.style.color='#1E2F4D';m.textContent='Bản xem trước: thông tin chưa được gửi đi. Gắn formEndpoint trong SITE để nhận đăng ký.';return;}
-    fetch(S.formEndpoint,{method:'POST',body:new FormData(f)}).then(function(){m.style.display='block';m.style.color='#2A9D8F';m.textContent='Cảm ơn Quý trường. Chúng tôi sẽ liên hệ trong cùng ngày làm việc.';f.reset();}).catch(function(){m.style.display='block';m.style.color='#C94E2D';m.textContent='Chưa gửi được. Vui lòng thử lại sau ít phút.';});
-  });
 })();
 
-document.querySelectorAll('[data-role]').forEach(function(a){a.addEventListener('click',function(){var r=document.getElementById('role');if(!r)return;r.value=a.dataset.role==='phuhuynh'?'phu-huynh':'';});});
 
 if(window.matchMedia('(min-width:761px)').matches){document.querySelectorAll('details[data-dopen]').forEach(function(d){d.open=true;});}
 </script>
